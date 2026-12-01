@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Anna Sweet is a welcoming social lifestyle community for friendly conversations, new connections, fashion inspiration and beauty interests.">
+  <meta name="theme-color" content="#f8f1ed">
+  <title>Anna Sweet | Conversations & Lifestyle</title>
+  <style>
+    :root{--ink:#34272a;--muted:#76666a;--rose:#b87883;--cream:#fbf7f3;--line:#eadeda}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--cream);color:var(--ink);font-family:Arial,Helvetica,sans-serif;line-height:1.65}
+    a{color:inherit}
+    .topbar{padding:18px 7%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);background:#fffaf7}
+    .brand{font-family:Georgia,serif;font-size:1.45rem;letter-spacing:2px;font-weight:bold}
+    nav{display:flex;gap:22px;font-size:.92rem}
+    nav a{text-decoration:none;color:var(--muted)}
+    nav a:hover{color:var(--rose)}
+    .hero{min-height:570px;padding:85px 8%;display:grid;grid-template-columns:1.05fr .95fr;gap:45px;align-items:center;background:linear-gradient(115deg,#f6e8e5,#fbf7f3 65%)}
+    .eyebrow{text-transform:uppercase;letter-spacing:3px;color:var(--rose);font-size:.76rem;font-weight:bold}
+    h1,h2{font-family:Georgia,'Times New Roman',serif;font-weight:normal;line-height:1.15}
+    h1{font-size:clamp(3rem,6vw,5.2rem);margin:16px 0}
+    .hero p{max-width:530px;color:var(--muted);font-size:1.08rem}
+    .button{display:inline-block;margin-top:18px;padding:13px 25px;background:var(--ink);color:white;text-decoration:none;border-radius:3px;font-size:.9rem}
+    .button:hover{background:var(--rose)}
+    .hero-art{min-height:360px;border-radius:48% 48% 5px 5px;background:linear-gradient(145deg,#e9c9c6,#d8a9a6 48%,#f4e4dc);display:flex;align-items:center;justify-content:center;text-align:center;padding:30px;position:relative;overflow:hidden}
+    .hero-art:before,.hero-art:after{content:"";position:absolute;border:1px solid rgba(255,255,255,.65);border-radius:50%;width:250px;height:250px}
+    .hero-art:after{width:310px;height:310px}
+    .art-text{position:relative;z-index:1;color:#fff;font-family:Georgia,serif;font-size:2.1rem;text-shadow:0 2px 12px #8f6666}
+    section{padding:76px 8%}
+    .section-head{text-align:center;max-width:680px;margin:0 auto 38px}
+    h2{font-size:clamp(2.1rem,4vw,3.2rem);margin:8px 0 14px}
+    .section-head p,.card p,.about p,.contact p{color:var(--muted)}
+    .cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;max-width:1080px;margin:auto}
+    .card{background:white;border:1px solid var(--line);padding:30px;min-height:220px}
+    .number{font-family:Georgia,serif;color:var(--rose);font-size:2rem}
+    .card h3{font-family:Georgia,serif;font-size:1.55rem;font-weight:normal;margin:8px 0}
+    .about{background:#f4e9e5;text-align:center}
+    .about-inner{max-width:770px;margin:auto}
+    .contact{text-align:center}
+    .contact p{max-width:570px;margin:0 auto}
+    .note{font-size:.88rem;color:var(--muted);margin-top:14px}
+    footer{padding:25px 7%;background:#34272a;color:#f8eeeb;text-align:center;font-size:.85rem}
+    @media(max-width:800px){.cards{grid-template-columns:1fr 1fr}}
+    @media(max-width:700px){.topbar{align-items:flex-start;gap:14px;flex-direction:column}nav{gap:14px;flex-wrap:wrap}.hero{grid-template-columns:1fr;padding:65px 7%;gap:28px}.hero-art{min-height:270px}section{padding:60px 7%}}
+    @media(max-width:480px){.cards{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">ANNA SWEET</div>
+    <nav aria-label="Main navigation">
+      <a href="#home">Home</a><a href="#community">Community</a><a href="#interests">Interests</a><a href="#about">About</a><a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div>
+        <div class="eyebrow">A welcoming social lifestyle space</div>
+        <h1>Good chats.<br>New connections.</h1>
+        <p>Welcome to Anna Sweet, a friendly space for open conversations, meeting new friends and sharing the little things we enjoy, from everyday stories to fashion and beauty inspiration.</p>
+        <a class="button" href="https://t.me/annahsweett" target="_blank" rel="noopener noreferrer">Join the conversation</a>
+      </div>
+      <div class="hero-art" role="img" aria-label="Abstract blush and rose editorial design">
+        <div class="art-text">Come as you are.<br>Let's connect.</div>
+      </div>
+    </section>
+
+    <section id="community">
+      <div class="section-head">
+        <div class="eyebrow">A place to connect</div>
+        <h2>There's room for a new friend</h2>
+        <p>Sometimes a good conversation is the best part of the day. Anna Sweet welcomes people who enjoy meeting others, exchanging ideas and getting to know new friends in a respectful, positive environment.</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="number">01</div>
+          <h3>Friendly Chats</h3>
+          <p>Share everyday thoughts, stories, interests and light-hearted conversations with a welcoming community.</p>
+        </article>
+        <article class="card">
+          <div class="number">02</div>
+          <h3>New Friendships</h3>
+          <p>Make room for fresh connections, discover common interests and treat everyone with kindness and respect.</p>
+        </article>
+        <article class="card">
+          <div class="number">03</div>
+          <h3>Shared Interests</h3>
+          <p>Talk about fashion, beauty, lifestyle ideas and the things that make everyday life interesting.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="interests" style="background:#fffaf7">
+      <div class="section-head">
+        <div class="eyebrow">More to talk about</div>
+        <h2>Fashion, beauty & everyday life</h2>
+        <p>Our conversations can travel from personal style to self-care, new ideas and everyday experiences. Everyone is welcome to bring their own interests to the mix.</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="number">A</div>
+          <h3>Fashion Inspiration</h3>
+          <p>Exchange outfit ideas, personal style inspiration and looks that express individuality.</p>
+        </article>
+        <article class="card">
+          <div class="number">B</div>
+          <h3>Beauty & Self-Care</h3>
+          <p>Share beauty inspiration, self-care ideas and positive everyday routines.</p>
+        </article>
+        <article class="card">
+          <div class="number">C</div>
+          <h3>Life & Lifestyle</h3>
+          <p>Enjoy conversations about hobbies, experiences, culture and the small things worth sharing.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="about-inner">
+        <div class="eyebrow">The spirit of Anna Sweet</div>
+        <h2>Connection begins with a conversation</h2>
+        <p>Anna Sweet is a social lifestyle platform built around welcoming conversations and positive connections. We believe people should feel comfortable sharing their interests, discovering common ground and getting to know one another. Kindness, respect and genuine conversation are at the heart of this space.</p>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="eyebrow">Come say hello</div>
+      <h2>Your next good chat starts here</h2>
+      <p>Want to connect with Anna Sweet or join the conversation? Visit us on Telegram.</p>
+      <a class="button" href="https://t.me/annahsweett" target="_blank" rel="noopener noreferrer">Chat with Anna Sweet on Telegram</a>
+      <div class="note">Please be kind, respect boundaries and protect your personal information when chatting online.</div>
+    </section>
+  </main>
+
+  <footer>
+    <div>© 2026 Anna Sweet. All rights reserved.</div>
+    <div>Friendly conversations • New connections • Shared interests</div>
+  </footer>
+</body>
+</html>
